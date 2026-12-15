@@ -23,24 +23,32 @@ let package = Package(
         .library(
             name: "VoximplantVideoEffects",
             targets: ["VoximplantVideoEffects"]
+        ),
+        .library(
+            name: "VoximplantCallKitHelper",
+            targets: ["VoximplantCallKitHelper"]
         )
     ],
     targets: [
         .binaryTarget(name: "VoximplantCore",
-                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.5.0/VoximplantCore.zip",
-                      checksum: "05fcc78b890b891bdfb1d92ee17b626a5dcf6b67709377cd898fd3c00c72ba1e"
+                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantCore.zip",
+                      checksum: "b281ad4870b34952ce9fc654d8a8c02ee6a29c16228c318b32f7ddd2e6aea11f"
                      ),
         .binaryTarget(name: "VoximplantMessaging",
-                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.5.0/VoximplantMessaging.zip",
-                      checksum: "765659fadcb32108e818350c28fd51e2effc8bd27ffa2ff4eeb7695bd2989f8e"
+                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantMessaging.zip",
+                      checksum: "186cfb92522decff545268a85519812267a5d2f9a45f9132affd64e464414941"
                      ),
         .binaryTarget(name: "VoximplantCalls",
-                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.5.0/VoximplantCalls.zip",
-                      checksum: "aa1672985ee3154bb4e56cc8f8fadf2de12a4aa88d894f75dbd30669f202e7a4"
+                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantCalls.zip",
+                      checksum: "4f39be8f55118617f90f4bf68ae15fbf799293a2b3ef93d4e4fd7928b0478890"
                      ),
         .binaryTarget(name: "VoximplantVideoEffects",
-                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.5.0/VoximplantVideoEffects.zip",
-                      checksum: "23413b409a2097c8ae208fa79d3a68cd0ac56127be7ccf5064bec96e495c8d05"
+                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantVideoEffects.zip",
+                      checksum: "2684ab407f5393d34307e26d19cceffebe402b101b5ff9d9c01e43cca2542c6b"
+                     ),
+        .binaryTarget(name: "VoximplantCallKitHelper",
+                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantVideoEffects.zip",
+                      checksum: "e9afcef5a09c331ea37e076375925d498b47f9801f1e0b9d6e708cc5cb7c0538"
                      ),
         .binaryTarget(name: "VoximplantWebRTC",
                       url: "https://s3.eu-central-1.amazonaws.com/voximplant-releases/ios-webrtc/144.0.0/WebRTC.zip",
