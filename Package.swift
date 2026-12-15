@@ -47,7 +47,7 @@ let package = Package(
                       checksum: "2684ab407f5393d34307e26d19cceffebe402b101b5ff9d9c01e43cca2542c6b"
                      ),
         .binaryTarget(name: "VoximplantCallKitHelper",
-                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantVideoEffects.zip",
+                      url: "https://voximplant-releases.s3.eu-central-1.amazonaws.com/ios-sdk/3.6.0/VoximplantCallKitHelper.zip",
                       checksum: "e9afcef5a09c331ea37e076375925d498b47f9801f1e0b9d6e708cc5cb7c0538"
                      ),
         .binaryTarget(name: "VoximplantWebRTC",
